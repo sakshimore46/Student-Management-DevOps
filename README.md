@@ -15,6 +15,26 @@ This application helps educational institutions manage student information and a
 - **Authentication:** Login and logout functionality.
 - **Search:** Search student records.
 
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.jpeg)
+
+### Student Management
+![Student Management](screenshots/students.jpeg)
+
+### Course Management
+![Course Management](screenshots/courses.jpeg)
+
+### Enrollment Management
+![Enrollment Management](screenshots/enrollments.jpeg)
+
+### Marks Management
+![Marks Management](screenshots/marks.jpeg)
+
+### Attendance Management
+![Attendance Management](screenshots/attendance.jpeg)
+
 ## Technologies Used
 
 | Technology | Purpose |
