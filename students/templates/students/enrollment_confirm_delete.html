@@ -1,0 +1,32 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="card p-4">
+
+    <h2>Delete Enrollment</h2>
+
+    <p>
+        Are you sure you want to delete the enrollment of
+        <strong>{{ enrollment.student.name }}</strong>?
+    </p>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <button type="submit" class="btn btn-danger">
+            Yes, Delete
+        </button>
+
+        <a href="{% url 'enrollment_list' %}"
+           class="btn btn-secondary">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,112 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="dashboard-page">
+
+    <!-- Dashboard Header -->
+    <div class="dashboard-header">
+        <div>
+            <span class="dashboard-overline">OVERVIEW</span>
+            <h2>Dashboard</h2>
+            <p>Welcome to your student administration portal.</p>
+        </div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="dashboard-stats">
+
+        <div class="dashboard-card">
+            <div class="card-top">
+                <span class="stat-label">TOTAL STUDENTS</span>
+                <span class="stat-icon icon-blue">ST</span>
+            </div>
+            <h3>{{ total_students }}</h3>
+            <p>Registered students</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-top">
+                <span class="stat-label">TOTAL COURSES</span>
+                <span class="stat-icon icon-purple">CR</span>
+            </div>
+            <h3>{{ total_courses }}</h3>
+            <p>Available courses</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-top">
+                <span class="stat-label">ENROLLMENTS</span>
+                <span class="stat-icon icon-teal">EN</span>
+            </div>
+            <h3>{{ total_enrollments }}</h3>
+            <p>Student enrollments</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-top">
+                <span class="stat-label">MARKS RECORDS</span>
+                <span class="stat-icon icon-orange">MK</span>
+            </div>
+            <h3>{{ total_marks }}</h3>
+            <p>Academic records</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-top">
+                <span class="stat-label">PRESENT</span>
+                <span class="stat-icon icon-green">PR</span>
+            </div>
+            <h3>{{ present_count }}</h3>
+            <p>Present attendance records</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-top">
+                <span class="stat-label">ABSENT</span>
+                <span class="stat-icon icon-red">AB</span>
+            </div>
+            <h3>{{ absent_count }}</h3>
+            <p>Absent attendance records</p>
+        </div>
+
+    </div>
+
+    <!-- Academic Summary -->
+    <div class="academic-summary">
+
+        <div class="section-heading">
+            <div>
+                <span class="dashboard-overline">ACADEMIC OVERVIEW</span>
+                <h4>Academic Summary</h4>
+            </div>
+        </div>
+
+        <div class="summary-grid">
+
+            <div class="summary-item">
+                <span>Total Attendance</span>
+                <h3>{{ total_attendance }}</h3>
+                <small>Attendance records</small>
+            </div>
+
+            <div class="summary-item">
+                <span>Average Marks</span>
+                <h3>{{ average_marks|default:0|floatformat:2 }}</h3>
+                <small>Overall academic average</small>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Note -->
+    <div class="dashboard-footer">
+        <span>Student Management System</span>
+        <span>Academic Administration</span>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,116 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="course-page">
+
+    <!-- Page Header -->
+    <div class="course-page-header">
+
+        <div>
+            <span class="course-overline">ACADEMIC MANAGEMENT</span>
+            <h2>Courses</h2>
+            <p>View and manage available academic courses.</p>
+        </div>
+
+        <a href="{% url 'course_create' %}" class="add-course-btn">
+            <span>+</span> Add Course
+        </a>
+
+    </div>
+
+    <!-- Course Records -->
+    <div class="course-records-card">
+
+        <div class="course-records-header">
+            <div>
+                <h4>Course Directory</h4>
+                <p>List of all available courses</p>
+            </div>
+
+            <span class="course-records-label">COURSE DATA</span>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table professional-course-table">
+
+                <thead>
+                    <tr>
+                        <th>COURSE CODE</th>
+                        <th>COURSE TITLE</th>
+                        <th>DESCRIPTION</th>
+                        <th>DURATION</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for course in courses %}
+
+                    <tr>
+
+                        <td>
+                            <span class="course-code">
+                                {{ course.course_code }}
+                            </span>
+                        </td>
+
+                        <td class="professional-course-title">
+                            {{ course.title }}
+                        </td>
+
+                        <td class="course-description">
+                            {{ course.description|default:"—" }}
+                        </td>
+
+                        <td>
+                            <span class="course-duration">
+                                {{ course.duration }}
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="course-actions">
+
+                                <a href="{% url 'course_update' course.id %}"
+                                   class="course-edit-btn">
+                                    Edit
+                                </a>
+
+                                <a href="{% url 'course_delete' course.id %}"
+                                   class="course-delete-btn">
+                                    Delete
+                                </a>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="5" class="course-empty-state">
+                            <div class="empty-course-title">
+                                No courses available
+                            </div>
+                            <p>Add a course to get started.</p>
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

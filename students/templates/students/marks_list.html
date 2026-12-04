@@ -1,0 +1,117 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="marks-page">
+
+    <!-- Page Header -->
+    <div class="marks-page-header">
+
+        <div>
+            <span class="marks-overline">ACADEMIC MANAGEMENT</span>
+            <h2>Marks Management</h2>
+            <p>View and manage student academic performance.</p>
+        </div>
+
+        <a href="{% url 'marks_create' %}" class="add-marks-btn">
+            <span>+</span> Add Marks
+        </a>
+
+    </div>
+
+    <!-- Marks Records -->
+    <div class="marks-table-card">
+
+        <div class="marks-table-header">
+            <div>
+                <h4>Marks Records</h4>
+                <p>Student academic performance details</p>
+            </div>
+
+            <span class="marks-records-label">ACADEMIC DATA</span>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table professional-marks-table">
+
+                <thead>
+                    <tr>
+                        <th>STUDENT NAME</th>
+                        <th>COURSE</th>
+                        <th>SUBJECT</th>
+                        <th>MARKS OBTAINED</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for mark in marks %}
+
+                    <tr>
+
+                        <td class="marks-student-name">
+                            {{ mark.student.name }}
+                        </td>
+
+                        <td>
+                            <span class="marks-course-name">
+                                {{ mark.course.title }}
+                            </span>
+                        </td>
+
+                        <td class="marks-subject">
+                            {{ mark.subject }}
+                        </td>
+
+                        <td>
+                            <div class="marks-score">
+                                <strong>{{ mark.marks_obtained }}</strong>
+                                <span>/ 100</span>
+                            </div>
+                        </td>
+
+                        <td>
+                            <div class="marks-actions">
+
+                                <a href="{% url 'marks_update' mark.id %}"
+                                   class="marks-edit-btn">
+                                    Edit
+                                </a>
+
+                                <a href="{% url 'marks_delete' mark.id %}"
+                                   class="marks-delete-btn">
+                                    Delete
+                                </a>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="5" class="marks-empty-state">
+                            <div class="empty-marks-title">
+                                No marks records found
+                            </div>
+                            <p>Add marks to view student academic performance.</p>
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

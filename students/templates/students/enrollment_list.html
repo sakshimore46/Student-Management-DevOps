@@ -1,0 +1,109 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="enrollment-page">
+
+    <!-- Page Header -->
+    <div class="enrollment-page-header">
+
+        <div>
+            <span class="enrollment-overline">ACADEMIC MANAGEMENT</span>
+            <h2>Enrollments</h2>
+            <p>View and manage student course enrollments.</p>
+        </div>
+
+        <a href="{% url 'enrollment_create' %}"
+           class="add-enrollment-btn">
+            <span>+</span> Enroll Student
+        </a>
+
+    </div>
+
+    <!-- Enrollment Records -->
+    <div class="enrollment-table-card">
+
+        <div class="enrollment-table-header">
+            <div>
+                <h4>Enrollment Records</h4>
+                <p>List of registered student enrollments</p>
+            </div>
+
+            <span class="enrollment-records-label">
+                ENROLLMENT DATA
+            </span>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table professional-enrollment-table">
+
+                <thead>
+                    <tr>
+                        <th>STUDENT NAME</th>
+                        <th>COURSE</th>
+                        <th>ADMISSION DATE</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for enrollment in enrollments %}
+
+                    <tr>
+
+                        <td class="enrollment-student-name">
+                            {{ enrollment.student.name }}
+                        </td>
+
+                        <td>
+                            <span class="enrollment-course-name">
+                                {{ enrollment.course.title }}
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="enrollment-date">
+                                {{ enrollment.admission_date|date:"d M Y" }}
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="enrollment-actions">
+
+                                <a href="{% url 'enrollment_delete' enrollment.id %}"
+                                   class="enrollment-delete-btn">
+                                    Delete
+                                </a>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="4" class="enrollment-empty-state">
+                            <div class="empty-enrollment-title">
+                                No enrollments found
+                            </div>
+                            <p>Enroll a student in a course to get started.</p>
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

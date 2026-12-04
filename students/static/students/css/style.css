@@ -1,0 +1,1645 @@
+
+/* =========================================
+   STUDENT MANAGEMENT SYSTEM
+   Clean Professional Stylesheet
+========================================= */
+
+/* ---------- Global Styles ---------- */
+
+body {
+    background: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+h1, h2, h3, h4 {
+    color: #172b49;
+    font-weight: 600;
+}
+
+.btn {
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+
+.card {
+    border: none;
+    border-radius: 9px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.04);
+}
+
+.form-control,
+.form-select {
+    border-radius: 5px;
+    padding: 10px 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #34577e;
+    box-shadow: 0 0 0 3px rgba(52, 87, 126, 0.09);
+}
+
+.main-content {
+    padding-top: 28px;
+    padding-bottom: 40px;
+}
+
+
+/* ---------- Main Navbar ---------- */
+
+.custom-navbar {
+    background: #172b49 !important;
+    min-height: 76px;
+    padding: 10px 0;
+    box-shadow: 0 3px 12px rgba(15, 30, 50, 0.15);
+}
+
+.custom-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #fff !important;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-right: 25px;
+}
+
+.custom-brand:hover {
+    color: #fff !important;
+}
+
+.custom-brand small {
+    display: block;
+    color: #a9b9cc;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.7px;
+    margin-top: 5px;
+}
+
+.brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    background: #31577f;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 7px;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.custom-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.custom-nav-links .nav-link {
+    color: #c5d0df !important;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 10px 12px !important;
+    border-radius: 5px;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.custom-nav-links .nav-link:hover {
+    color: white !important;
+    background: rgba(255,255,255,0.09);
+}
+
+.custom-nav-links .nav-link.active {
+    color: white !important;
+    background: #31577f;
+    font-weight: 600;
+}
+
+.navbar-logout {
+    margin-left: 18px;
+}
+
+.navbar-logout form {
+    margin: 0;
+}
+
+.logout-btn {
+    background: transparent;
+    border: 1px solid #8294aa;
+    color: white;
+    padding: 9px 17px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background: #b64a4a;
+    border-color: #b64a4a;
+    color: white;
+}
+
+.custom-toggler {
+    border: 1px solid #8294aa;
+    padding: 6px 9px;
+}
+
+.custom-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.12);
+}
+
+
+/* ---------- Common Page Elements ---------- */
+
+.dashboard-page,
+.student-page,
+.course-page,
+.enrollment-page,
+.marks-page,
+.attendance-page,
+.course-form-page {
+    padding: 12px 0 30px;
+}
+
+.dashboard-overline,
+.student-overline,
+.course-overline,
+.enrollment-overline,
+.marks-overline,
+.attendance-overline {
+    display: block;
+    color: #8290a3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-bottom: 7px;
+}
+
+.dashboard-header h2,
+.student-page-header h2,
+.course-page-header h2,
+.enrollment-page-header h2,
+.marks-page-header h2,
+.attendance-page-header h2 {
+    color: #172b49;
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.dashboard-header p,
+.student-page-header p,
+.course-page-header p,
+.enrollment-page-header p,
+.marks-page-header p,
+.attendance-page-header p {
+    color: #788494;
+    font-size: 14px;
+    margin: 0;
+}
+
+.student-page-header,
+.course-page-header,
+.enrollment-page-header,
+.marks-page-header,
+.attendance-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+
+/* ---------- Common Add Buttons ---------- */
+
+.add-student-btn,
+.add-course-btn,
+.add-enrollment-btn,
+.add-marks-btn,
+.add-attendance-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 18px;
+    background: #203d60;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.add-student-btn:hover,
+.add-course-btn:hover,
+.add-enrollment-btn:hover,
+.add-marks-btn:hover,
+.add-attendance-btn:hover {
+    background: #142b47;
+    color: white;
+}
+
+.add-student-btn span,
+.add-course-btn span,
+.add-enrollment-btn span,
+.add-marks-btn span,
+.add-attendance-btn span {
+    font-size: 20px;
+    line-height: 14px;
+}
+
+
+/* =========================================
+   DASHBOARD
+========================================= */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.dashboard-card {
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 9px;
+    padding: 22px 23px;
+    min-height: 155px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(25, 42, 65, 0.08);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.stat-label {
+    color: #758195;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.stat-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.icon-blue {
+    background: #eaf1fc;
+    color: #315c9a;
+}
+
+.icon-purple {
+    background: #f1edfa;
+    color: #7454a5;
+}
+
+.icon-teal {
+    background: #e6f5f3;
+    color: #278579;
+}
+
+.icon-orange {
+    background: #fff1e5;
+    color: #c47a32;
+}
+
+.icon-green {
+    background: #e8f5ec;
+    color: #32834d;
+}
+
+.icon-red {
+    background: #fcecec;
+    color: #bd4b4b;
+}
+
+.dashboard-card h3 {
+    color: #172b49;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.dashboard-card p {
+    color: #8993a1;
+    font-size: 12px;
+    margin: 0;
+}
+
+.academic-summary {
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 9px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.035);
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h4 {
+    color: #172b49;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.summary-item {
+    background: #f7f8fa;
+    border: 1px solid #edf0f3;
+    border-radius: 7px;
+    padding: 22px;
+}
+
+.summary-item span {
+    color: #748094;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.summary-item h3 {
+    color: #172b49;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 12px 0 5px;
+}
+
+.summary-item small {
+    color: #929baa;
+    font-size: 11px;
+}
+
+.dashboard-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    color: #929baa;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   STUDENT LIST
+========================================= */
+
+.student-search-card,
+.student-records-card {
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.035);
+}
+
+.student-search-card {
+    margin-bottom: 25px;
+}
+
+.student-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-input-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+.search-symbol {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8793a3;
+    font-size: 23px;
+    pointer-events: none;
+}
+
+.search-input-wrapper .form-control {
+    height: 45px;
+    padding-left: 42px;
+    border: 1px solid #dce2e9;
+    border-radius: 5px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.search-input-wrapper .form-control:focus {
+    border-color: #34577e;
+    box-shadow: 0 0 0 3px rgba(52, 87, 126, 0.09);
+}
+
+.student-search-btn,
+.student-clear-btn {
+    height: 45px;
+    min-width: 90px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 0 17px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.student-search-btn {
+    border: none;
+    background: #203d60;
+    color: white;
+}
+
+.student-search-btn:hover {
+    background: #142b47;
+}
+
+.student-clear-btn {
+    border: 1px solid #dce2e9;
+    color: #596579;
+    background: white;
+}
+
+.student-clear-btn:hover {
+    background: #f4f6f9;
+    color: #172b49;
+}
+
+.student-records-header,
+.course-records-header,
+.enrollment-table-header,
+.marks-table-header,
+.attendance-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.student-records-header h4,
+.course-records-header h4,
+.enrollment-table-header h4,
+.marks-table-header h4,
+.attendance-table-header h4 {
+    color: #172b49;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.student-records-header p,
+.course-records-header p,
+.enrollment-table-header p,
+.marks-table-header p,
+.attendance-table-header p {
+    color: #8993a1;
+    font-size: 12px;
+    margin: 0;
+}
+
+.records-label,
+.course-records-label,
+.enrollment-records-label,
+.marks-records-label,
+.attendance-records-label {
+    color: #718096;
+    background: #f2f5f8;
+    padding: 7px 11px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.professional-student-table,
+.professional-course-table,
+.professional-enrollment-table,
+.professional-marks-table,
+.professional-attendance-table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.professional-student-table thead th,
+.professional-course-table thead th,
+.professional-enrollment-table thead th,
+.professional-marks-table thead th,
+.professional-attendance-table thead th {
+    background: #f5f7fa;
+    color: #657287;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    padding: 15px 13px;
+    border-bottom: 1px solid #e9edf2;
+    white-space: nowrap;
+}
+
+.professional-student-table tbody td,
+.professional-course-table tbody td,
+.professional-enrollment-table tbody td,
+.professional-marks-table tbody td,
+.professional-attendance-table tbody td {
+    color: #596579;
+    font-size: 13px;
+    padding: 16px 13px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.professional-student-table tbody tr:last-child td,
+.professional-course-table tbody tr:last-child td,
+.professional-enrollment-table tbody tr:last-child td,
+.professional-marks-table tbody tr:last-child td,
+.professional-attendance-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.professional-student-table tbody tr:hover,
+.professional-course-table tbody tr:hover,
+.professional-enrollment-table tbody tr:hover,
+.professional-marks-table tbody tr:hover,
+.professional-attendance-table tbody tr:hover {
+    background: #fafbfd;
+}
+
+.roll-number,
+.course-code {
+    display: inline-block;
+    padding: 5px 9px;
+    background: #edf3fa;
+    color: #315477;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.professional-student-name,
+.professional-course-title,
+.enrollment-student-name,
+.marks-student-name,
+.attendance-student-name {
+    color: #25364d !important;
+    font-weight: 600;
+}
+
+.student-actions,
+.course-actions,
+.marks-actions,
+.attendance-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.student-edit-btn,
+.student-delete-btn,
+.course-edit-btn,
+.course-delete-btn,
+.marks-edit-btn,
+.marks-delete-btn,
+.attendance-edit-btn,
+.attendance-delete-btn {
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.student-edit-btn,
+.course-edit-btn,
+.marks-edit-btn,
+.attendance-edit-btn {
+    background: #edf3fa;
+    color: #315477;
+}
+
+.student-edit-btn:hover,
+.course-edit-btn:hover,
+.marks-edit-btn:hover,
+.attendance-edit-btn:hover {
+    background: #dce8f5;
+    color: #203d60;
+}
+
+.student-delete-btn,
+.course-delete-btn,
+.marks-delete-btn,
+.attendance-delete-btn {
+    background: #fceeee;
+    color: #b64a4a;
+}
+
+.student-delete-btn:hover,
+.course-delete-btn:hover,
+.marks-delete-btn:hover,
+.attendance-delete-btn:hover {
+    background: #f8dede;
+    color: #963737;
+}
+
+.student-empty-state,
+.course-empty-state,
+.enrollment-empty-state,
+.marks-empty-state,
+.attendance-empty-state {
+    text-align: center;
+    padding: 45px 15px !important;
+}
+
+.empty-title,
+.empty-course-title,
+.empty-enrollment-title,
+.empty-marks-title,
+.empty-attendance-title {
+    color: #344054;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.student-empty-state p,
+.course-empty-state p,
+.enrollment-empty-state p,
+.marks-empty-state p,
+.attendance-empty-state p {
+    color: #929baa;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+/* =========================================
+   STUDENT FORM
+========================================= */
+
+.student-form-page {
+    max-width: 750px;
+    margin: 20px auto 40px;
+}
+
+.form-header {
+    margin-bottom: 22px;
+}
+
+.form-header h2 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #172554;
+}
+
+.form-header p {
+    color: #777;
+    margin-bottom: 0;
+}
+
+.student-form-card {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+}
+
+.student-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.student-form-card label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.student-form-card input,
+.student-form-card select,
+.student-form-card textarea {
+    display: block;
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    transition: 0.2s;
+}
+
+.student-form-card input:focus,
+.student-form-card select:focus,
+.student-form-card textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.field-error,
+.student-form-card .errorlist {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 6px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.form-actions .btn {
+    padding: 10px 22px;
+    font-weight: 500;
+    border-radius: 7px;
+}
+
+
+/* =========================================
+   COURSE LIST
+========================================= */
+
+.course-records-card,
+.enrollment-table-card,
+.marks-table-card,
+.attendance-table-card {
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 8px;
+    padding: 22px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.035);
+}
+
+.course-description {
+    max-width: 300px;
+}
+
+.course-duration {
+    color: #596579;
+    font-size: 12px;
+}
+
+.course-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.course-records-label {
+    display: inline-block;
+}
+
+
+/* =========================================
+   COURSE FORM
+========================================= */
+
+.course-form-header {
+    margin-bottom: 28px;
+}
+
+.course-form-header h2 {
+    color: #172b49;
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.course-form-header p {
+    color: #788494;
+    font-size: 14px;
+    margin: 0;
+}
+
+.course-form-card {
+    max-width: 800px;
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.035);
+}
+
+.course-form-card-header {
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.course-form-card-header h4 {
+    color: #172b49;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.course-form-card-header p {
+    color: #8993a1;
+    font-size: 12px;
+    margin: 0;
+}
+
+.course-form-fields p {
+    margin-bottom: 22px;
+}
+
+.course-form-fields label {
+    display: block;
+    color: #344054;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.course-form-fields input,
+.course-form-fields textarea,
+.course-form-fields select {
+    display: block;
+    width: 100%;
+    min-height: 45px;
+    padding: 10px 13px;
+    border: 1px solid #dce2e9;
+    border-radius: 5px;
+    background: #fbfcfd;
+    color: #344054;
+    font-size: 13px;
+    box-shadow: none;
+    transition: 0.2s;
+}
+
+.course-form-fields textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.course-form-fields input:focus,
+.course-form-fields textarea:focus,
+.course-form-fields select:focus {
+    outline: none;
+    border-color: #34577e;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(52, 87, 126, 0.09);
+}
+
+.course-form-fields .helptext {
+    display: block;
+    color: #929baa;
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.course-form-fields .errorlist,
+.course-form-errors {
+    color: #b64a4a;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.course-form-errors {
+    padding: 12px;
+    background: #fceeee;
+    border-radius: 5px;
+}
+
+.course-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 22px;
+    margin-top: 10px;
+    border-top: 1px solid #edf0f3;
+}
+
+.course-save-btn,
+.course-cancel-btn {
+    min-width: 120px;
+    height: 43px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 18px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.course-save-btn {
+    border: none;
+    background: #203d60;
+    color: white;
+}
+
+.course-save-btn:hover {
+    background: #142b47;
+}
+
+.course-cancel-btn {
+    border: 1px solid #dce2e9;
+    background: white;
+    color: #596579;
+}
+
+.course-cancel-btn:hover {
+    background: #f4f6f9;
+    color: #172b49;
+}
+
+
+/* =========================================
+   ENROLLMENT
+========================================= */
+
+.enrollment-course-name,
+.marks-course-name,
+.attendance-course-name {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #edf3fa;
+    color: #315477;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.enrollment-date,
+.marks-subject,
+.attendance-date {
+    color: #596579;
+    font-size: 12px;
+}
+
+.enrollment-actions {
+    display: flex;
+    align-items: center;
+}
+
+.enrollment-delete-btn {
+    display: inline-block;
+    padding: 7px 12px;
+    background: #fceeee;
+    color: #b64a4a;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.enrollment-delete-btn:hover {
+    background: #f8dede;
+    color: #963737;
+}
+
+
+/* =========================================
+   MARKS
+========================================= */
+
+.marks-score {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.marks-score strong {
+    color: #203d60;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.marks-score span {
+    color: #929baa;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   ATTENDANCE
+========================================= */
+
+.attendance-filter-card {
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(25, 42, 65, 0.035);
+}
+
+.attendance-filter-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.attendance-filter-group {
+    flex: 1;
+    max-width: 400px;
+}
+
+.attendance-filter-group label {
+    display: block;
+    color: #344054;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.attendance-filter-group .form-select {
+    height: 44px;
+    border: 1px solid #dce2e9;
+    border-radius: 5px;
+    color: #596579;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.attendance-filter-group .form-select:focus {
+    border-color: #34577e;
+    box-shadow: 0 0 0 3px rgba(52, 87, 126, 0.09);
+}
+
+.attendance-filter-actions {
+    display: flex;
+    gap: 9px;
+}
+
+.attendance-filter-btn,
+.attendance-clear-btn {
+    min-width: 85px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.attendance-filter-btn {
+    border: none;
+    background: #203d60;
+    color: white;
+}
+
+.attendance-filter-btn:hover {
+    background: #142b47;
+}
+
+.attendance-clear-btn {
+    border: 1px solid #dce2e9;
+    background: white;
+    color: #596579;
+}
+
+.attendance-clear-btn:hover {
+    background: #f4f6f9;
+    color: #172b49;
+}
+
+.attendance-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.present-status {
+    background: #eaf6ef;
+    color: #27834e;
+}
+
+.absent-status {
+    background: #fceeee;
+    color: #b64a4a;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+
+/* =========================================
+   ADMIN LOGIN
+========================================= */
+
+.login-body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f1f2f0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202b3c;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+.login-layout {
+    width: 100%;
+    max-width: 1080px;
+    min-height: 590px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 15px 45px rgba(25, 35, 50, 0.08);
+}
+
+.login-welcome {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 42px 45px;
+    background: #172b49;
+    color: white;
+}
+
+.welcome-top {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    position: relative;
+    z-index: 2;
+}
+
+.welcome-top span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.brand-mark {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #172b49;
+    font-size: 23px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+    max-width: 390px;
+    margin-top: 60px;
+    margin-bottom: 35px;
+}
+
+.welcome-label {
+    color: #c5d2e4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.welcome-content h1 {
+    color: white;
+    font-size: 38px;
+    line-height: 1.25;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+}
+
+.welcome-description {
+    color: #d1d9e5;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.welcome-divider {
+    width: 55px;
+    height: 3px;
+    background: #d0ad75;
+    margin: 30px 0 18px;
+}
+
+.welcome-footer {
+    color: #c5d2e4;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+.welcome-decoration {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+}
+
+.decoration-one {
+    width: 300px;
+    height: 300px;
+    right: -150px;
+    top: 100px;
+}
+
+.decoration-two {
+    width: 220px;
+    height: 220px;
+    right: -110px;
+    top: 140px;
+}
+
+.login-form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px;
+    background: white;
+}
+
+.login-form-container {
+    width: 100%;
+    max-width: 360px;
+}
+
+.login-heading {
+    margin-bottom: 38px;
+}
+
+.login-overline {
+    display: inline-block;
+    color: #9a7b4f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.login-heading h2 {
+    color: #172b49;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+    margin-bottom: 10px;
+}
+
+.login-heading p {
+    color: #7a8492;
+    font-size: 14px;
+}
+
+.login-field {
+    margin-bottom: 24px;
+}
+
+.login-field label {
+    display: block;
+    color: #344054;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.login-field .form-control {
+    height: 49px;
+    border: 1px solid #dce1e7;
+    border-radius: 5px;
+    padding: 12px 14px;
+    font-size: 14px;
+    background: #fbfcfd;
+    box-shadow: none;
+}
+
+.login-field .form-control::placeholder {
+    color: #a0a8b3;
+}
+
+.login-field .form-control:focus {
+    border-color: #34577e;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(52, 87, 126, 0.10);
+}
+
+.login-button {
+    width: 100%;
+    height: 49px;
+    border: none;
+    border-radius: 5px;
+    background: #203d60;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: background 0.2s ease;
+}
+
+.login-button:hover {
+    background: #142b47;
+}
+
+.login-button span {
+    font-size: 19px;
+}
+
+.login-bottom {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f2;
+    text-align: center;
+}
+
+.login-bottom span {
+    color: #929ba7;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.login-copyright {
+    color: #89919b;
+    font-size: 11px;
+    margin-top: 22px;
+    text-align: center;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1199px) {
+    .custom-navbar {
+        padding: 13px 0;
+    }
+
+    .custom-nav-links {
+        align-items: stretch;
+        gap: 3px;
+        padding-top: 15px;
+    }
+
+    .custom-nav-links .nav-link {
+        padding: 11px 13px !important;
+    }
+
+    .navbar-logout {
+        margin: 12px 0 5px;
+    }
+
+    .navbar-logout form {
+        width: 100%;
+    }
+
+    .logout-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 900px) {
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .student-page-header,
+    .course-page-header,
+    .enrollment-page-header,
+    .marks-page-header,
+    .attendance-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .student-search {
+        flex-wrap: wrap;
+    }
+
+    .search-input-wrapper {
+        flex-basis: 100%;
+    }
+
+    .student-records-card,
+    .course-records-card,
+    .enrollment-table-card,
+    .marks-table-card,
+    .attendance-table-card {
+        padding: 15px;
+    }
+
+    .student-records-header,
+    .course-records-header,
+    .enrollment-table-header,
+    .marks-table-header,
+    .attendance-table-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .attendance-filter-form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .attendance-filter-group {
+        max-width: none;
+    }
+
+    .attendance-filter-actions {
+        flex-wrap: wrap;
+    }
+
+    .login-wrapper {
+        padding: 20px 12px;
+    }
+
+    .login-layout {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+    .login-welcome {
+        min-height: 280px;
+        padding: 28px;
+    }
+
+    .welcome-content {
+        margin-top: 35px;
+        margin-bottom: 0;
+    }
+
+    .welcome-content h1 {
+        font-size: 28px;
+    }
+
+    .welcome-description {
+        font-size: 13px;
+    }
+
+    .login-form-section {
+        padding: 40px 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .student-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .student-form-card {
+        padding: 22px;
+    }
+
+    .form-actions,
+    .course-form-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-actions .btn,
+    .course-save-btn,
+    .course-cancel-btn {
+        width: 100%;
+    }
+
+    .course-form-card {
+        padding: 20px;
+    }
+
+    .course-form-header h2 {
+        font-size: 24px;
+    }
+
+    .dashboard-header h2,
+    .student-page-header h2,
+    .course-page-header h2,
+    .enrollment-page-header h2,
+    .marks-page-header h2,
+    .attendance-page-header h2 {
+        font-size: 24px;
+    }
+
+    .academic-summary {
+        padding: 18px;
+    }
+
+    .dashboard-footer {
+        flex-direction: column;
+        gap: 7px;
+    }
+}
+
+@media (max-width: 550px) {
+    .dashboard-stats,
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-brand {
+        font-size: 14px;
+    }
+
+    .brand-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .main-content {
+        padding-top: 20px;
+    }
+
+    .student-search-btn,
+    .student-clear-btn {
+        flex: 1;
+    }
+
+    .records-label,
+    .course-records-label,
+    .enrollment-records-label,
+    .marks-records-label,
+    .attendance-records-label {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .welcome-content h1 {
+        font-size: 24px;
+    }
+
+    .login-heading h2 {
+        font-size: 27px;
+    }
+}

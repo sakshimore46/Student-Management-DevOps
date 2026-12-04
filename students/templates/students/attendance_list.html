@@ -1,0 +1,182 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="attendance-page">
+
+    <!-- Page Header -->
+    <div class="attendance-page-header">
+
+        <div>
+            <span class="attendance-overline">ACADEMIC MANAGEMENT</span>
+            <h2>Attendance Management</h2>
+            <p>Monitor and manage student attendance records.</p>
+        </div>
+
+        <a href="{% url 'attendance_create' %}"
+           class="add-attendance-btn">
+            <span>+</span> Mark Attendance
+        </a>
+
+    </div>
+
+    <!-- Attendance Filter -->
+    <div class="attendance-filter-card">
+
+        <form method="GET" class="attendance-filter-form">
+
+            <div class="attendance-filter-group">
+
+                <label for="status">Filter by Attendance Status</label>
+
+                <select name="status" id="status" class="form-select">
+
+                    <option value="">All Attendance</option>
+
+                    <option value="Present"
+                        {% if selected_status == 'Present' %}selected{% endif %}>
+                        Present
+                    </option>
+
+                    <option value="Absent"
+                        {% if selected_status == 'Absent' %}selected{% endif %}>
+                        Absent
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="attendance-filter-actions">
+
+                <button type="submit" class="attendance-filter-btn">
+                    Filter
+                </button>
+
+                <a href="{% url 'attendance_list' %}"
+                   class="attendance-clear-btn">
+                    Clear
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Attendance Records -->
+    <div class="attendance-table-card">
+
+        <div class="attendance-table-header">
+
+            <div>
+                <h4>Attendance Records</h4>
+                <p>Student attendance history and status</p>
+            </div>
+
+            <span class="attendance-records-label">
+                ATTENDANCE DATA
+            </span>
+
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table professional-attendance-table">
+
+                <thead>
+                    <tr>
+                        <th>STUDENT NAME</th>
+                        <th>COURSE</th>
+                        <th>DATE</th>
+                        <th>ATTENDANCE STATUS</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for record in attendance %}
+
+                    <tr>
+
+                        <td class="attendance-student-name">
+                            {{ record.student.name }}
+                        </td>
+
+                        <td>
+                            <span class="attendance-course-name">
+                                {{ record.course.title }}
+                            </span>
+                        </td>
+
+                        <td class="attendance-date">
+                            {{ record.date|date:"d M Y" }}
+                        </td>
+
+                        <td>
+
+                            {% if record.status == 'Present' %}
+
+                                <span class="attendance-status present-status">
+                                    <span class="status-dot"></span>
+                                    Present
+                                </span>
+
+                            {% else %}
+
+                                <span class="attendance-status absent-status">
+                                    <span class="status-dot"></span>
+                                    Absent
+                                </span>
+
+                            {% endif %}
+
+                        </td>
+
+                        <td>
+                            <div class="attendance-actions">
+
+                                <a href="{% url 'attendance_update' record.id %}"
+                                   class="attendance-edit-btn">
+                                    Edit
+                                </a>
+
+                                <a href="{% url 'attendance_delete' record.id %}"
+                                   class="attendance-delete-btn">
+                                    Delete
+                                </a>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="5" class="attendance-empty-state">
+
+                            <div class="empty-attendance-title">
+                                No attendance records found
+                            </div>
+
+                            <p>Mark attendance to view student records here.</p>
+
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

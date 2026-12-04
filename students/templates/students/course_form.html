@@ -1,0 +1,60 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<div class="course-form-page">
+
+    <!-- Page Header -->
+    <div class="course-form-header">
+        <div>
+            <span class="course-overline">ACADEMIC MANAGEMENT</span>
+
+            <h2>{{ title }}</h2>
+
+            <p>Add or update course information.</p>
+        </div>
+    </div>
+
+    <!-- Course Form Card -->
+    <div class="course-form-card">
+
+        <div class="course-form-card-header">
+            <h4>Course Information</h4>
+            <p>Enter the details of the academic course below.</p>
+        </div>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            {% if form.non_field_errors %}
+                <div class="course-form-errors">
+                    {{ form.non_field_errors }}
+                </div>
+            {% endif %}
+
+            <div class="course-form-fields">
+                {{ form.as_p }}
+            </div>
+
+            <div class="course-form-actions">
+
+                <button type="submit" class="course-save-btn">
+                    Save Course
+                </button>
+
+                <a href="{% url 'course_list' %}"
+                   class="course-cancel-btn">
+                    Cancel
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}
